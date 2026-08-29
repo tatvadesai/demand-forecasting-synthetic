@@ -1,0 +1,7 @@
+# Source business data, forecasts and R sessions are never publishable.
+data/*.csv
+!data/synthetic_weekly_demand.csv
+data/*.xlsx
+exports/
+.Rhistory
+.RData
